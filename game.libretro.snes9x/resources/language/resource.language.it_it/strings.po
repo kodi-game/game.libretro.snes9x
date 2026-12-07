@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.snes9x\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2017-02-04 09:56i\n"
-"PO-Revision-Date: 2026-08-23 06:28+0000\n"
+"PO-Revision-Date: 2026-12-07 11:07+0000\n"
 "Last-Translator: Massimo Pissarello <mapi68@gmail.com>\n"
 "Language-Team: Italian <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-snes9x/it_it/>\n"
 "Language: it_it\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.8.1\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 msgctxt "Addon Summary"
 msgid "Nintendo - SNES / SFC (Snes9x)"
@@ -199,7 +199,7 @@ msgstr "PAL"
 
 msgctxt "#30056"
 msgid "Choose the preferred content aspect ratio. This will only apply when RetroArch's aspect ratio is set to 'Core provided' in the Video settings."
-msgstr "Scegli il rapporto d'aspetto preferito per il contenuto. Si applica solo quando il rapporto d'aspetto di RetroArch è impostato su 'Fornito dal core' nelle impostazioni Video."
+msgstr "Scegli le proporzioni preferite del contenuto. Si applica solo quando le proporzioni di RetroArch sono impostate su 'Fornito dal core' nelle impostazioni Video."
 
 msgctxt "#30057"
 msgid "4:3 (Preserved)"
@@ -291,7 +291,7 @@ msgstr "Composito"
 
 msgctxt "#30079"
 msgid "S-Video"
-msgstr "S-Video"
+msgstr "S-video"
 
 msgctxt "#30080"
 msgid "RGB"
@@ -323,7 +323,7 @@ msgstr "Lineare"
 
 msgctxt "#30087"
 msgid "Enabling this will allow pressing / quickly alternating / holding both left and right (or up and down) directions at the same time. This may cause movement-based glitches."
-msgstr "Attivando questa opzione sarà possibile premere / alternare rapidamente / tenere premute contemporaneamente entrambe le direzioni sinistra e destra (o su e giù). Questo può causare glitch legati al movimento."
+msgstr "Abilitando questa opzione sarà possibile premere / alternare rapidamente / tenere premute contemporaneamente entrambe le direzioni sinistra e destra (o su e giù). Questo può causare glitch legati al movimento."
 
 msgctxt "#30088"
 msgid "Show Light Gun Settings"
@@ -335,7 +335,7 @@ msgstr "Attiva la configurazione dell'input del fucile Super Scope / Justifier /
 
 msgctxt "#30090"
 msgid "Run the audio pipeline at 44.1 kHz when an MSU-1 game is loaded. When disabled, MSU-1's 44.1 kHz PCM stream is decimated to the SNES's native ~32 kHz output with no anti-alias filtering, folding the track's top octave into the audible band as slight hiss. When enabled, the MSU-1 stream passes through bit-exactly and the SPC sound is upsampled cleanly. Has no effect on non-MSU-1 games. Changing this takes effect on the next content load."
-msgstr "Esegue la pipeline audio a 44.1 kHz quando è caricato un gioco MSU-1. Se disattivato, lo stream PCM a 44.1 kHz di MSU-1 viene decimato all'output nativo di ~32 kHz dello SNES senza filtro anti-aliasing, ripiegando l'ottava più alta della traccia nella banda udibile come lieve fruscio. Se attivato, lo stream MSU-1 passa inalterato e il suono SPC viene ricampionato verso l'alto in modo pulito. Non ha effetto sui giochi non MSU-1. La modifica ha effetto al successivo caricamento del contenuto."
+msgstr "Esegue la pipeline audio a 44.1 kHz quando è caricato un gioco MSU-1. Se disabilitato, lo stream PCM a 44.1 kHz di MSU-1 viene decimato all'output nativo di ~32 kHz dello SNES senza filtro anti-aliasing, ripiegando l'ottava più alta della traccia nella banda udibile come lieve fruscio. Se attivato, lo stream MSU-1 passa inalterato e il suono SPC viene ricampionato verso l'alto in modo pulito. Non ha effetto sui giochi non MSU-1. La modifica ha effetto al successivo caricamento del contenuto."
 
 msgctxt "#30091"
 msgid "Show Advanced Audio/Video Settings"
@@ -347,11 +347,11 @@ msgstr "Attiva la configurazione dei parametri a basso livello di livelli video 
 
 msgctxt "#30093"
 msgid "Emulation Hacks"
-msgstr "Trucchi di emulazione"
+msgstr "Hack di emulazione"
 
 msgctxt "#30094"
 msgid "Configure processor overclocking and emulation accuracy parameters affecting low-level performance and compatibility."
-msgstr "Configura l'overclock del processore e i parametri di accuratezza dell'emulazione che influiscono su prestazioni a basso livello e compatibilità."
+msgstr "Configura i parametri di overclock del processore e di accuratezza dell'emulazione che influiscono sulle prestazioni a basso livello e sulla compatibilità."
 
 msgctxt "#30095"
 msgid "SuperFX coprocessor frequency multiplier. Can improve frame rate or cause timing errors. Values under 100% can improve game performance on slow devices."
@@ -411,7 +411,7 @@ msgstr "Configura l'input del fucile Super Scope / Justifier / M.A.C.S."
 
 msgctxt "#30109"
 msgid "Use a mouse-controlled 'Light Gun' or 'Touchscreen' input."
-msgstr "Usa un input 'Pistola ottica' o 'Touchscreen' controllato dal mouse."
+msgstr "Usa un ingresso 'Pistola ottica' o 'Touchscreen' controllato dal mouse."
 
 msgctxt "#30110"
 msgid "Swap the positions of the Super Scope 'Fire' and 'Cursor' buttons."
@@ -435,23 +435,23 @@ msgstr "Configura i parametri a basso livello di livelli video / effetti grafici
 
 msgctxt "#30115"
 msgid "4:3"
-msgstr ""
+msgstr "4:3"
 
 msgctxt "#30116"
 msgid "Touchscreen"
-msgstr ""
+msgstr "Touchscreen"
 
 msgctxt "#30117"
 msgid "Reduce Slowdown (Unsafe)"
-msgstr ""
+msgstr "Riduci i rallentamenti (non sicuro)"
 
 msgctxt "#30118"
 msgid "Reduce Flickering (Unsafe)"
-msgstr ""
+msgstr "Riduci lo sfarfallio (non sicuro)"
 
 msgctxt "#30119"
 msgid "Mode"
-msgstr ""
+msgstr "Modalità"
 
 #~ msgctxt "#30009"
 #~ msgid "Reduce Slowdown (Hack, Unsafe)"
