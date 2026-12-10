@@ -1,1 +1,1 @@
-snes9x https://github.com/libretro/snes9x/archive/204ea1c0b851f960cbf223075eb1c25641cb483c.tar.gz
+snes9x https://github.com/libretro/snes9x/archive/f79edacc82d318420d463403b02bd7f4c2582566.tar.gz
