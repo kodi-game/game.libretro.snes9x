@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.snes9x\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2017-02-04 09:56i\n"
-"PO-Revision-Date: 2026-08-22 02:50+0000\n"
+"PO-Revision-Date: 2026-12-18 18:03+0000\n"
 "Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-snes9x/es_es/>\n"
 "Language: es_es\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.8.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "Nintendo - SNES / SFC (Snes9x)"
@@ -27,11 +27,11 @@ msgstr "Snes9x es un emulador gratuito y portátil de SNES y Super Famicom[CR][C
 
 msgctxt "Addon Disclaimer"
 msgid "The Snes9X team is not connected or affiliated with any mentioned company in any way. The opinions of the Snes9X team do not reflect the views of the various companies mentioned here. Companies and all products pertaining to that company are trademarks of that company. Please contact that company for trademark and copyright information."
-msgstr "El equipo de Snes9X no está relacionado ni afiliado a ninguna de las empresas mencionadas. Las opiniones del equipo de Snes9X no reflejan los puntos de vista de las distintas empresas mencionadas aquí. Las empresas y todos los productos pertenecientes a esa empresa son marcas registradas de esa empresa. Póngase en contacto con dicha empresa para obtener información sobre marcas comerciales y derechos de autor."
+msgstr "El equipo de Snes9X no está relacionado ni afiliado en modo alguno con ninguna de las empresas mencionadas. Las opiniones del equipo de Snes9X no reflejan los puntos de vista de las distintas empresas mencionadas aquí. Las empresas y todos los productos pertenecientes a esas empresas son marcas comerciales de dichas empresas. Para obtener información sobre marcas comerciales y derechos de autor, contactar con la empresa correspondiente."
 
 msgctxt "#30001"
 msgid "Console Region (Reload Core)"
-msgstr "Región de la Consola (recargar núcleo)"
+msgstr "Región de la Consola (Recargar Núcleo)"
 
 msgctxt "#30002"
 msgid "Preferred Aspect Ratio"
@@ -59,55 +59,55 @@ msgstr "Permitir Direcciones Opuestas"
 
 msgctxt "#30008"
 msgid "SuperFX Overclocking"
-msgstr "SuperFX Overclocking"
+msgstr "Overclocking de SuperFX"
 
 msgctxt "#30011"
 msgid "Randomize Memory (Unsafe)"
-msgstr "Memoria Aleatoria (inseguro)"
+msgstr "Aleatorizar Memoria (Inseguro)"
 
 msgctxt "#30012"
 msgid "Block Invalid VRAM Access"
-msgstr "Bloqueo Acceso VRAM Inválido"
+msgstr "Bloquear Acceso Inválido a la VRAM"
 
 msgctxt "#30013"
 msgid "Echo Buffer Hack (Unsafe, only enable for old addmusic hacks)"
-msgstr "Hack para Búfer de Resonancia (inseguro, habilitar sólo para viejos hacks de addmusic)"
+msgstr "Hack del Búfer de Eco (Inseguro, activar solo para hacks antiguos de addmusic)"
 
 msgctxt "#30015"
 msgid "Super Scope Reverse Trigger Buttons"
-msgstr "Super Scope Botones del Gatillo Inverso"
+msgstr "Invertir Botones de Gatillo del Super Scope"
 
 msgctxt "#30016"
 msgid "Super Scope Crosshair"
-msgstr "Punto de Mira Super Scope"
+msgstr "Punto de Mira del Super Scope"
 
 msgctxt "#30017"
 msgid "Super Scope Color"
-msgstr "Color Super Scope"
+msgstr "Color del Super Scope"
 
 msgctxt "#30018"
 msgid "Justifier 1 Crosshair"
-msgstr "Punto de Mira Justifier 1"
+msgstr "Punto de Mira del Justifier 1"
 
 msgctxt "#30019"
 msgid "Justifier 1 Color"
-msgstr "Color Justifier 1"
+msgstr "Color del Justifier 1"
 
 msgctxt "#30020"
 msgid "Justifier 2 Crosshair"
-msgstr "Punto de Mira Justifier 2"
+msgstr "Punto de Mira del Justifier 2"
 
 msgctxt "#30021"
 msgid "Justifier 2 Color"
-msgstr "Color Justifier 2"
+msgstr "Color del Justifier 2"
 
 msgctxt "#30022"
 msgid "M.A.C.S. Rifle Crosshair"
-msgstr "Punto de Mira M.A.C.S. Rifle"
+msgstr "Punto de Mira del Rifle M.A.C.S."
 
 msgctxt "#30023"
 msgid "M.A.C.S. Rifle Color"
-msgstr "Color M.A.C.S. Rifle"
+msgstr "Color del Rifle M.A.C.S."
 
 msgctxt "#30024"
 msgid "Show Layer 1"
@@ -135,43 +135,43 @@ msgstr "Activar Efectos de Transparencia"
 
 msgctxt "#30039"
 msgid "Volume % for Sound Channel 1"
-msgstr "Volumen % para Sonido Canal 1"
+msgstr "Volumen % del Canal de Sonido 1"
 
 msgctxt "#30040"
 msgid "Volume % for Sound Channel 2"
-msgstr "Volumen % para Sonido Canal 2"
+msgstr "Volumen % del Canal de Sonido 2"
 
 msgctxt "#30041"
 msgid "Volume % for Sound Channel 3"
-msgstr "Volumen % para Sonido Canal 3"
+msgstr "Volumen % del Canal de Sonido 3"
 
 msgctxt "#30042"
 msgid "Volume % for Sound Channel 4"
-msgstr "Volumen % para Sonido Canal 4"
+msgstr "Volumen % del Canal de Sonido 4"
 
 msgctxt "#30043"
 msgid "Volume % for Sound Channel 5"
-msgstr "Volumen % para Sonido Canal 5"
+msgstr "Volumen % del Canal de Sonido 5"
 
 msgctxt "#30044"
 msgid "Volume % for Sound Channel 6"
-msgstr "Volumen % para Sonido Canal 6"
+msgstr "Volumen % del Canal de Sonido 6"
 
 msgctxt "#30045"
 msgid "Volume % for Sound Channel 7"
-msgstr "Volumen % para Sonido Canal 7"
+msgstr "Volumen % del Canal de Sonido 7"
 
 msgctxt "#30046"
 msgid "Volume % for Sound Channel 8"
-msgstr "Volumen % para Sonido Canal 8"
+msgstr "Volumen % del Canal de Sonido 8"
 
 msgctxt "#30047"
 msgid "HD Mode 7 Scale"
-msgstr "Escala HD Modo 7"
+msgstr "Escala de Modo 7 HD"
 
 msgctxt "#30048"
 msgid "HD Mode 7 Filtering"
-msgstr "Filtro HD Modo 7"
+msgstr "Filtrado de Modo 7 HD"
 
 msgctxt "#30050"
 msgid "MSU-1 Enhanced Audio"
@@ -179,279 +179,279 @@ msgstr "Audio Mejorado MSU-1"
 
 msgctxt "#30051"
 msgid "SuperFX Timing Model (Experimental)"
-msgstr "Modelo de Sincronización SuperFX (Experimental)"
+msgstr "Modelo de Temporización de SuperFX (Experimental)"
 
 msgctxt "#30052"
 msgid "Specify which region the system is from. 'PAL' is 50hz, 'NTSC' is 60hz. Games will run faster or slower than normal if the incorrect region is selected."
-msgstr ""
+msgstr "Especifica la región del sistema. 'PAL' es 50hz y 'NTSC' es 60hz. Si se selecciona una región incorrecta, los juegos funcionarán más rápido o más lento de lo normal."
 
 msgctxt "#30053"
 msgid "Auto"
-msgstr ""
+msgstr "Automático"
 
 msgctxt "#30054"
 msgid "NTSC"
-msgstr ""
+msgstr "NTSC"
 
 msgctxt "#30055"
 msgid "PAL"
-msgstr ""
+msgstr "PAL"
 
 msgctxt "#30056"
 msgid "Choose the preferred content aspect ratio. This will only apply when RetroArch's aspect ratio is set to 'Core provided' in the Video settings."
-msgstr ""
+msgstr "Elige la relación de aspecto preferida del contenido. Solo se aplica cuando la relación de aspecto de RetroArch está en 'Proporcionada por el núcleo' en los ajustes de Vídeo."
 
 msgctxt "#30057"
 msgid "4:3 (Preserved)"
-msgstr ""
+msgstr "4:3 (Conservada)"
 
 msgctxt "#30058"
 msgid "Uncorrected"
-msgstr ""
+msgstr "Sin Corregir"
 
 msgctxt "#30059"
 msgid "Remove the borders at the top and bottom of the screen, typically unused by games and hidden by the bezel of a standard-definition television. 'Auto' will attempt to detect and crop the ~8 pixel overscan based on the current content."
-msgstr ""
+msgstr "Elimina los bordes superior e inferior de la pantalla, que normalmente no usan los juegos y quedan ocultos por el marco de un televisor de definición estándar. 'Automático' intenta detectar y recortar el overscan de ~8 píxeles según el contenido actual."
 
 msgctxt "#30060"
 msgid "~8 Pixels"
-msgstr ""
+msgstr "~8 Píxeles"
 
 msgctxt "#30061"
 msgid "12 Pixels"
-msgstr ""
+msgstr "12 Píxeles"
 
 msgctxt "#30062"
 msgid "16 Pixels"
-msgstr ""
+msgstr "16 Píxeles"
 
 msgctxt "#30063"
 msgid "Auto (~8 Pixels)"
-msgstr ""
+msgstr "Automático (~8 Píxeles)"
 
 msgctxt "#30064"
 msgid "Render Mode 7 backgrounds at a higher horizontal resolution. 2x/4x sample the rotation matrix at sub-pixel steps; the _hv variants additionally resample vertically for square pixels. From snes9x2010."
-msgstr ""
+msgstr "Renderiza los fondos de Modo 7 a una resolución horizontal mayor. 2x/4x muestrean la matriz de rotación en pasos de subpíxel; las variantes _hv remuestrean además en vertical para obtener píxeles cuadrados. Procede de snes9x2010."
 
 msgctxt "#30065"
 msgid "2x"
-msgstr ""
+msgstr "2x"
 
 msgctxt "#30066"
 msgid "4x"
-msgstr ""
+msgstr "4x"
 
 msgctxt "#30067"
 msgid "2x (H+V)"
-msgstr ""
+msgstr "2x (H+V)"
 
 msgctxt "#30068"
 msgid "4x (H+V)"
-msgstr ""
+msgstr "4x (H+V)"
 
 msgctxt "#30069"
 msgid "Texture sampling filter for HD Mode 7. 'Stable' bilinear snaps to texel centres to avoid shimmer; 'Smooth' is full bilinear."
-msgstr ""
+msgstr "Filtro de muestreo de texturas del Modo 7 HD. 'Estable' es un bilineal que se ajusta al centro de los texels para evitar el parpadeo; 'Suave' es bilineal completo."
 
 msgctxt "#30070"
 msgid "Stable"
-msgstr ""
+msgstr "Estable"
 
 msgctxt "#30071"
 msgid "Smooth"
-msgstr ""
+msgstr "Suave"
 
 msgctxt "#30072"
 msgid "Blend adjacent pixels when game switches to hi-res mode (512x448). Required for certain games that use hi-res mode to produce transparency effects (Kirby's Dream Land, Jurassic Park...)."
-msgstr ""
+msgstr "Mezcla los píxeles adyacentes cuando el juego cambia al modo de alta resolución (512x448). Necesario en algunos juegos que usan el modo de alta resolución para generar efectos de transparencia (Kirby's Dream Land, Jurassic Park...)."
 
 msgctxt "#30073"
 msgid "Merge"
-msgstr ""
+msgstr "Fusionar"
 
 msgctxt "#30074"
 msgid "Blur"
-msgstr ""
+msgstr "Desenfocar"
 
 msgctxt "#30075"
 msgid "Apply a video filter to mimic various NTSC TV signals."
-msgstr ""
+msgstr "Aplica un filtro de vídeo que imita distintas señales de televisión NTSC."
 
 msgctxt "#30076"
 msgid "Monochrome"
-msgstr ""
+msgstr "Monocromo"
 
 msgctxt "#30077"
 msgid "RF"
-msgstr ""
+msgstr "RF"
 
 msgctxt "#30078"
 msgid "Composite"
-msgstr ""
+msgstr "Compuesto"
 
 msgctxt "#30079"
 msgid "S-Video"
-msgstr ""
+msgstr "S-Video"
 
 msgctxt "#30080"
 msgid "RGB"
-msgstr ""
+msgstr "RGB"
 
 msgctxt "#30081"
 msgid "Apply an audio filter. 'Gaussian' reproduces the bass-heavy sound of the original hardware. 'Cubic' and 'Sinc' are less accurate, and preserve more of the high range."
-msgstr ""
+msgstr "Aplica un filtro de audio. 'Gaussiano' reproduce el sonido con graves marcados del hardware original. 'Cúbico' y 'Sinc' son menos precisos y conservan más los agudos."
 
 msgctxt "#30082"
 msgid "Gaussian"
-msgstr ""
+msgstr "Gaussiano"
 
 msgctxt "#30083"
 msgid "Cubic"
-msgstr ""
+msgstr "Cúbico"
 
 msgctxt "#30084"
 msgid "Sinc"
-msgstr ""
+msgstr "Sinc"
 
 msgctxt "#30085"
 msgid "None"
-msgstr ""
+msgstr "Ninguno"
 
 msgctxt "#30086"
 msgid "Linear"
-msgstr ""
+msgstr "Lineal"
 
 msgctxt "#30087"
 msgid "Enabling this will allow pressing / quickly alternating / holding both left and right (or up and down) directions at the same time. This may cause movement-based glitches."
-msgstr ""
+msgstr "Al activarlo se permite pulsar / alternar rápidamente / mantener a la vez las direcciones izquierda y derecha (o arriba y abajo). Puede causar fallos relacionados con el movimiento."
 
 msgctxt "#30088"
 msgid "Show Light Gun Settings"
-msgstr ""
+msgstr "Mostrar Ajustes de Pistola de Luz"
 
 msgctxt "#30089"
 msgid "Enable configuration of Super Scope / Justifier / M.A.C.S. rifle input. NOTE: Quick Menu must be toggled for this setting to take effect."
-msgstr ""
+msgstr "Activa la configuración de la entrada del Super Scope / Justifier / rifle M.A.C.S. NOTA: es necesario alternar el Menú Rápido para que este ajuste surta efecto."
 
 msgctxt "#30090"
 msgid "Run the audio pipeline at 44.1 kHz when an MSU-1 game is loaded. When disabled, MSU-1's 44.1 kHz PCM stream is decimated to the SNES's native ~32 kHz output with no anti-alias filtering, folding the track's top octave into the audible band as slight hiss. When enabled, the MSU-1 stream passes through bit-exactly and the SPC sound is upsampled cleanly. Has no effect on non-MSU-1 games. Changing this takes effect on the next content load."
-msgstr ""
+msgstr "Ejecuta la cadena de audio a 44.1 kHz cuando se carga un juego MSU-1. Si se desactiva, el flujo PCM de 44.1 kHz del MSU-1 se diezma a la salida nativa de ~32 kHz de la SNES sin filtrado antialiasing, lo que pliega la octava superior de la pista en la banda audible como un ligero siseo. Si se activa, el flujo MSU-1 pasa sin alteraciones bit a bit y el sonido SPC se sobremuestrea de forma limpia. No tiene efecto en juegos sin MSU-1. El cambio surte efecto en la siguiente carga de contenido."
 
 msgctxt "#30091"
 msgid "Show Advanced Audio/Video Settings"
-msgstr ""
+msgstr "Mostrar Ajustes Avanzados de Audio/Vídeo"
 
 msgctxt "#30092"
 msgid "Enable configuration of low-level video layer / GFX effect / audio channel parameters. NOTE: Quick Menu must be toggled for this setting to take effect."
-msgstr ""
+msgstr "Activa la configuración de los parámetros de bajo nivel de capas de vídeo / efectos GFX / canales de audio. NOTA: es necesario alternar el Menú Rápido para que este ajuste surta efecto."
 
 msgctxt "#30093"
 msgid "Emulation Hacks"
-msgstr ""
+msgstr "Hacks de Emulación"
 
 msgctxt "#30094"
 msgid "Configure processor overclocking and emulation accuracy parameters affecting low-level performance and compatibility."
-msgstr ""
+msgstr "Configura el overclocking del procesador y los parámetros de precisión de la emulación que afectan al rendimiento y la compatibilidad de bajo nivel."
 
 msgctxt "#30095"
 msgid "SuperFX coprocessor frequency multiplier. Can improve frame rate or cause timing errors. Values under 100% can improve game performance on slow devices."
-msgstr ""
+msgstr "Multiplicador de frecuencia del coprocesador SuperFX. Puede mejorar la tasa de fotogramas o causar errores de temporización. Los valores inferiores al 100% pueden mejorar el rendimiento de los juegos en dispositivos lentos."
 
 msgctxt "#30096"
 msgid "'Compatibility' runs the GSU with snes9x2010's field-tested per-line budget. 'Hardware-derived' charges each instruction its approximate real GSU cycle cost (cache-aware fetches, 5-cycle memory accesses, amortized plot flushes), matching ares/MiSTer wait states; backported from mainline Snes9x. More accurate, less field-tested. Works together with SuperFX Overclocking."
-msgstr ""
+msgstr "'Compatibilidad' ejecuta el GSU con el presupuesto por línea de snes9x2010, probado en la práctica. 'Derivado del Hardware' aplica a cada instrucción su coste aproximado real en ciclos del GSU (lecturas con caché, accesos a memoria de 5 ciclos, vaciados de plot amortizados), igual que los estados de espera de ares/MiSTer; adaptado desde la versión principal de Snes9x. Más preciso, pero menos probado. Funciona junto con el Overclocking de SuperFX."
 
 msgctxt "#30097"
 msgid "Compatibility (snes9x2010)"
-msgstr ""
+msgstr "Compatibilidad (snes9x2010)"
 
 msgctxt "#30098"
 msgid "Hardware-derived"
-msgstr ""
+msgstr "Derivado del Hardware"
 
 msgctxt "#30099"
 msgid "Overclock SNES CPU. May cause games to crash! Use 'Light' for shorter loading times, 'Compatible' for most games exhibiting slowdown and 'Max' only if absolutely required (Gradius 3, Super R-type...)."
-msgstr ""
+msgstr "Hace overclock a la CPU de la SNES. ¡Puede hacer que los juegos se cuelguen! Usar 'Ligero' para acortar los tiempos de carga, 'Compatible' para la mayoría de los juegos con ralentizaciones y 'Máximo' solo si es imprescindible (Gradius 3, Super R-type...)."
 
 msgctxt "#30100"
 msgid "Light"
-msgstr ""
+msgstr "Ligero"
 
 msgctxt "#30101"
 msgid "Compatible"
-msgstr ""
+msgstr "Compatible"
 
 msgctxt "#30102"
 msgid "Max"
-msgstr ""
+msgstr "Máximo"
 
 msgctxt "#30103"
 msgid "Increases number of sprites that can be drawn simultaneously on screen."
-msgstr ""
+msgstr "Aumenta el número de sprites que se pueden dibujar a la vez en pantalla."
 
 msgctxt "#30104"
 msgid "Randomizes system RAM upon start-up. Some games such as 'Super Off Road' use system RAM as a random number generator for item placement and AI behavior, to make gameplay more unpredictable."
-msgstr ""
+msgstr "Aleatoriza la RAM del sistema al arrancar. Algunos juegos, como 'Super Off Road', usan la RAM del sistema como generador de números aleatorios para la colocación de objetos y el comportamiento de la IA, para que la jugabilidad sea más impredecible."
 
 msgctxt "#30105"
 msgid "Some homebrew/ROM hacks require this option to be disabled for correct operation."
-msgstr ""
+msgstr "Algunos homebrew/hacks de ROM requieren desactivar esta opción para funcionar correctamente."
 
 msgctxt "#30106"
 msgid "Some homebrew/ROM hacks require this option to be enabled for correct operation."
-msgstr ""
+msgstr "Algunos homebrew/hacks de ROM requieren activar esta opción para funcionar correctamente."
 
 msgctxt "#30107"
 msgid "Light Gun"
-msgstr ""
+msgstr "Pistola de Luz"
 
 msgctxt "#30108"
 msgid "Configure Super Scope / Justifier / M.A.C.S. rifle input."
-msgstr ""
+msgstr "Configura la entrada del Super Scope / Justifier / rifle M.A.C.S."
 
 msgctxt "#30109"
 msgid "Use a mouse-controlled 'Light Gun' or 'Touchscreen' input."
-msgstr ""
+msgstr "Usa una entrada de 'Pistola de Luz' controlada con el ratón o de 'Pantalla Táctil'."
 
 msgctxt "#30110"
 msgid "Swap the positions of the Super Scope 'Fire' and 'Cursor' buttons."
-msgstr ""
+msgstr "Intercambia las posiciones de los botones 'Disparo' y 'Cursor' del Super Scope."
 
 msgctxt "#30111"
 msgid "Change the crosshair size on screen."
-msgstr ""
+msgstr "Cambia el tamaño del punto de mira en pantalla."
 
 msgctxt "#30112"
 msgid "Change the crosshair color on screen."
-msgstr ""
+msgstr "Cambia el color del punto de mira en pantalla."
 
 msgctxt "#30113"
 msgid "Advanced Audio/Video Settings"
-msgstr ""
+msgstr "Ajustes Avanzados de Audio/Vídeo"
 
 msgctxt "#30114"
 msgid "Configure low-level video layer / GFX effect / audio channel parameters."
-msgstr ""
+msgstr "Configura los parámetros de bajo nivel de capas de vídeo / efectos GFX / canales de audio."
 
 msgctxt "#30115"
 msgid "4:3"
-msgstr ""
+msgstr "4:3"
 
 msgctxt "#30116"
 msgid "Touchscreen"
-msgstr ""
+msgstr "Pantalla Táctil"
 
 msgctxt "#30117"
 msgid "Reduce Slowdown (Unsafe)"
-msgstr ""
+msgstr "Reducir Ralentizaciones (Inseguro)"
 
 msgctxt "#30118"
 msgid "Reduce Flickering (Unsafe)"
-msgstr ""
+msgstr "Reducir Parpadeo (Inseguro)"
 
 msgctxt "#30119"
 msgid "Mode"
-msgstr ""
+msgstr "Modo"
 
 #~ msgctxt "#30009"
 #~ msgid "Reduce Slowdown (Hack, Unsafe)"
